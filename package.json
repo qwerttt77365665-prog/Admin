@@ -1,0 +1,15 @@
+{
+  "name": "muskan-admin-panel",
+  "version": "3.1.0",
+  "description": "𝐌𝐮𝐬𝐤𝐚𝐧 𝐏𝐚𝐧𝐞𝐥 𝐒𝐡𝐨𝐩 - static site + secure payment gateway backend (Render Web Service)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {}
+}
